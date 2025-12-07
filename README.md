@@ -1,6 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## React Folder Tree (with accessibility in mind)
+
+
+https://github.com/user-attachments/assets/3f81c675-3aee-455a-a933-3bd2be7c704e
+
+
 
 First, run the development server:
 
